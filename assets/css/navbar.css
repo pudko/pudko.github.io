@@ -313,3 +313,13 @@
     margin-top: 71px;
   }
 }
+
+/* Keep the additional information link readable on narrow desktop widths. */
+@media screen and (min-width: 921px) and (max-width: 1050px) {
+  .navbar { gap: 24px; }
+  .menu-items { gap: 18px; }
+  .menu-items .navbar-item { font-size: 1rem; }
+}
+/* The expanded menu scrolls rather than clipping links on short mobile screens. */
+.hamburger-menu { max-height: calc(100dvh - 106px); overflow-y: auto; }
+.hamburger-menu > a, .hamburger-menu > #hamburger-menu-footer { flex-shrink: 0; }

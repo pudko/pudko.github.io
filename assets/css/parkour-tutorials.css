@@ -58,56 +58,109 @@ body{
   padding-top: 1rem;
 }
 
+/* Equal-width, responsive scrolling video cards. */
 .parkour-tutorials-video-list-container {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+  padding-inline: clamp(12px, 4vw, 60px);
   margin-top: 92px;
+  gap: 12px;
 }
 
 .parkour-tutorials-video-list {
+  --video-gap: 24px;
+  --visible-cards: 4;
   display: flex;
-  gap: 40px;
-  max-width: 1800px;
-  margin-left: 122px;
-  padding-bottom: 20px;
+  gap: var(--video-gap);
+  width: 100%;
+  max-width: 1490px;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 8px 8px 16px;
   overflow-x: auto;
   align-items: stretch;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: #9bacba transparent;
 }
 
+/* When all cards fit, center the group. When they overflow, start at the left. */
+.parkour-tutorials-video-list .video-container:first-child {
+  margin-inline-start: auto;
+}
 .parkour-tutorials-video-list .video-container:last-child {
-  margin-right: 20px;
+  margin-inline-end: auto;
 }
 
 .video-container {
   display: flex;
   flex-direction: column;
-  -webkit-box-shadow: 0px 3px 8px 0px rgba(0,0,0,0.45);
-  -moz-box-shadow: 0px 3px 8px 0px rgba(0,0,0,0.45);
-  box-shadow: 0px 3px 8px 0px rgba(0,0,0,0.45);
-  border-radius: 25px;
+  flex: 0 0 calc((100% - (var(--visible-cards) - 1) * var(--video-gap)) / var(--visible-cards));
+  min-width: 0;
   max-width: 350px;
+  box-sizing: border-box;
+  border: 1px solid #000;
+  border-radius: 25px;
+  overflow: hidden;
+  background-color: white;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.35);
+  scroll-snap-align: start;
 }
 
 .video {
-  aspect-ratio: 16/9;
-  border-top-left-radius: 25px;
-  border-top-right-radius: 25px;
-  -webkit-box-shadow: 0px 3px 8px 0px rgba(0,0,0,0.45);
-  -moz-box-shadow: 0px 3px 8px 0px rgba(0,0,0,0.45);
-  box-shadow: 0px 3px 8px 0px rgba(0,0,0,0.45);
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  flex: 0 0 auto;
+  border: 0;
+  background-color: #000;
 }
 
 .video-info {
   box-sizing: border-box;
   padding: 1rem 1.2rem 1.2rem;
-  border-left: 1px solid #000;
-  border-bottom: 1px solid #000;
-  border-right: 1px solid #000;
-  border-bottom-left-radius: 25px;
-  border-bottom-right-radius: 25px;
   width: 100%;
   flex-grow: 1;
   background-color: white;
+}
+
+.video-carousel-controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.video-carousel-controls[hidden] { display: none; }
+.video-carousel-controls button {
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 1px solid #233548;
+  border-radius: 24px;
+  background: #fff;
+  color: #233548;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.video-carousel-controls button:not(:disabled):hover { background: #233548; color: #fff; }
+.video-carousel-controls button:disabled { opacity: 0.4; cursor: default; }
+.video-carousel-controls button:focus-visible,
+.parkour-tutorials-video-list:focus-visible { outline: 3px solid #fcb223; outline-offset: 3px; }
+
+@media (max-width: 1199px) {
+  .parkour-tutorials-video-list { --visible-cards: 3; }
+}
+@media (max-width: 899px) {
+  .parkour-tutorials-video-list { --visible-cards: 2; --video-gap: 18px; }
+}
+@media (max-width: 599px) {
+  .parkour-tutorials-video-list { --visible-cards: 1; --video-gap: 16px; max-width: 366px; }
 }
 
 .video-info-title {
@@ -136,16 +189,7 @@ body{
     padding-top: 1rem;
     margin-top: 2px;
   }
-  .parkour-tutorials-video-list {
-    margin-left: 60px;
-  }
 }
-@media only screen and (max-width: 1300px) {
-  .parkour-tutorials-video-list {
-    margin-left: 40px;
-  }
-}
-
 @media only screen and (max-width: 1000px) {
   .content-container{
     padding-left: 2.5rem;
@@ -157,10 +201,6 @@ body{
 
   .parkour-tutorials-video-list-container {
     margin-top: 70px;
-  }
-
-  .parkour-tutorials-video-list {
-    gap: 30px;
   }
 
   #parkour-art {
@@ -182,10 +222,6 @@ body{
     margin-top: 70px;
   }
 
-  .parkour-tutorials-video-list {
-    gap: 30px;
-  }
-
   #parkour-art {
     margin-bottom: 120px;
   }
@@ -199,23 +235,9 @@ body{
 
 @media only screen and (max-width: 650px) {
 
-  .parkour-tutorials-video-list {
-    margin-left: 30px;
-  }
-
-
   .video-info {
     padding-right: 20px;
     padding-left: 20px;
-  }
-
-  .video-info-title {
-    font-size: 24px;
-  }
-
-  .video-info-description {
-    font-size: 22px;
-    margin-top: 20px;
   }
 
   .parkour-tutorials-background {
@@ -251,29 +273,11 @@ body{
   h1{
     font-size: 1.8rem;
   }
-  .parkour-tutorials-video-list {
-    margin-left: 25px;
-    gap: 15px;
-  }
-
-  .video {
-    width: 238px;
-    height: 135px;
-  }
 
   .video-info {
     padding-right: 20px;
     padding-left: 20px;
     padding-top: 15px;
-  }
-
-  .video-info-title {
-    font-size: 12px;
-  }
-
-  .video-info-description {
-    font-size: 9px;
-    margin-top: 12px;
   }
 
   .parkour-tutorials-background {

@@ -303,6 +303,10 @@ h1 {
   margin-top: 52px;
 }
 
+#section-group-training .subscriptions {
+  justify-content: center;
+}
+
 .subscription-card {
   background-color: white;
   max-width: 370px;
@@ -1053,3 +1057,114 @@ h1 {
     font-size: 13px;
   }
 }
+
+/* Homepage registration actions: existing branding and current contact channels. */
+.training-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 48px;
+  max-width: 100%;
+  padding: 12px 25px;
+  border: 1px solid #233548;
+  border-radius: 12px;
+  background: #233548;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color .15s, color .15s;
+}
+.training-cta:hover { background-color: #3a526a; }
+.training-cta:focus-visible, .contact-cta:focus-visible, .training-contact-header button:focus-visible {
+  outline: 3px solid #fcb223;
+  outline-offset: 3px;
+}
+.hero-cta {
+  margin-top: 18px;
+  background: #fcb223;
+  border-color: #fcb223;
+  color: #233548;
+}
+.hero-cta:hover { background-color: #ffd069; }
+.training-actions {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 24px 20px 36px;
+  text-align: center;
+}
+#section-parkour-workshop .training-actions { padding-top: 0; padding-bottom: 52px; }
+@media (min-width: 921px) {
+  .section-welcome-header-wrapper { min-height: 330px; }
+  .section-welcome-header-wrapper::before {
+    left: 125px;
+    top: 0;
+    width: calc(100% - 125px);
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(0, 0, 0, .76), rgba(0, 0, 0, .47) 46%, transparent 90%), linear-gradient(0deg, rgba(0, 0, 0, .30), transparent 60%);
+  }
+  .hero-text {
+    box-sizing: border-box;
+    width: min(52%, 650px);
+    font-size: 1rem;
+    bottom: 1.5rem;
+  }
+  .hero-text h1 { font-size: clamp(1.7rem, 3vw, 2.8rem); line-height: 1.15; }
+  .hero-text p { font-size: 1.0625rem; line-height: 1.6; max-width: 540px; }
+}
+.training-contact-dialog {
+  box-sizing: border-box;
+  width: min(450px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  margin: auto;
+  border: 1px solid #233548;
+  border-radius: 20px;
+  background: white;
+  color: #233548;
+  box-shadow: 0 16px 55px rgba(0,0,0,.3);
+  overflow: auto;
+}
+.training-contact-dialog::backdrop { background: rgba(15, 23, 33, .78); }
+.training-contact-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 22px;
+  background: #233548;
+  color: #fff;
+}
+.training-contact-header h2 { font-size: 1.25rem; line-height: 1.3; margin: 0; }
+.training-contact-header button {
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font: inherit;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,.55);
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+}
+.training-contact-body { padding: 22px; display: grid; gap: 12px; }
+.training-contact-body p { font-size: 1rem; line-height: 1.5; margin: 0 0 4px; }
+.contact-cta {
+  display: block;
+  padding: 12px 16px;
+  border: 1px solid #233548;
+  border-radius: 12px;
+  background: #fcb223;
+  color: #233548;
+  text-align: center;
+  font-weight: 700;
+}
+.contact-cta:hover { background: #ffd069; }
+.contact-cta-secondary { background: white; }
+.contact-cta-secondary:hover { background: #eef2f5; }
+body:has(.training-contact-dialog[open]) { overflow: hidden; }
