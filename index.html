@@ -50,7 +50,7 @@
     <link rel="stylesheet" href="assets/css/navbar.css" />
     <link rel="stylesheet" href="assets/css/footer.css" />
 
-    <link rel="stylesheet" href="assets/css/index.css" />
+    <link rel="stylesheet" href="assets/css/index-lokality-r3.css" />
   </head>
   <body style="background-image: url('assets/svg/patternSsedy.svg?t=1')">
     <div class="container">
@@ -157,7 +157,7 @@
           <div class="description-container">
             <h1>PLAYINMOVE – MIESTO, KDE POHYB ZAČÍNA!</h1>
             <div class="description">
-              <p>Tréningy parkouru, freerunningu a všestranného pohybu pre deti a mládež v Jump Centre Drietoma.</p>
+              <p>Tréningy parkouru, freerunningu a všestranného pohybu v Trenčíne a Drietomej.</p>
             </div>
             <a class="training-cta hero-cta" href="kontakt.html" data-interest="training" aria-haspopup="dialog">Prihlásiť sa na tréning</a>
           </div>
@@ -196,13 +196,17 @@
         <div class="training-background group">
           <div class="content-container">
             <h1>SKUPINOVÝ TRÉNING</h1>
-            <span class="training-title-description">PARKOUR, TRAMPOLÍNY, WORKOUT, HRY</span>
+            <a class="training-location" href="kontakt.html#lokalita-trencin">
+              <img src="assets/svg/location-icon.svg" alt="" />
+              <span><strong>Trenčín</strong><span class="training-location-separator"> · </span>Mestská športová hala</span>
+            </a>
+            <span class="training-title-description">PARKOUR, WORKOUT, POHYBOVÉ HRY</span>
             <div class="training-description">
               <p>
                 Na našich tréningoch Playinmove vytvárame pre deti základy zdravého životného štýlu plného pohybu a radosti. Vedené tréningy rozvíjajúce všestranný pohyb, kondíciu a psychiku, s cieľom bezpečne sa naučiť parkourové kúsky či saltá.
               </p>
               <p>
-                Tréningy prebiehajú každý pondelok a stredu od 16:45 do 17:45 v Jump Centre Drietoma. Sú určené pre pokročilých, najmä pre deti vo veku 7 – 14 rokov.
+                Tréningy prebiehajú v Mestskej športovej hale v Trenčíne na Mládežníckej 1. Sú určené pre pokročilých, najmä pre deti vo veku 7 – 14 rokov. Presný rozvrh upresníme.
               </p>
             </div>
           </div>
@@ -229,6 +233,7 @@
               <div class="info-content-description">
                 <div class="info-content-date">Po a St</div>
                 <div class="info-content-time">16:45 - 17:45</div>
+                <div class="schedule-provisional">predbežný termín</div>
               </div>
             </div>
             <div class="info-content-container" style="background-color: #233548; color:white;">
@@ -400,12 +405,22 @@
         <div class="training-background individual">
           <div class="content-container">
             <h1>INDIVIDUÁLNY TRÉNING</h1>
+            <div class="training-locations" aria-label="Miesta individuálnych tréningov">
+              <a class="training-location" href="kontakt.html#lokalita-drietoma">
+                <img src="assets/svg/location-icon.svg" alt="" />
+                <span><strong>Drietoma</strong><span class="training-location-separator"> · </span>Jump Centrum</span>
+              </a>
+              <a class="training-location" href="kontakt.html#lokalita-trencin">
+                <img src="assets/svg/location-icon.svg" alt="" />
+                <span><strong>Trenčín</strong><span class="training-location-separator"> · </span>Mestská športová hala</span>
+              </a>
+            </div>
             <span class="training-title-description">PARKOUR, WORKOUT, TRAMPOLÍNY </span>
             <div class="training-description individual">
               <p>
                 Tréning je prispôsobený potrebám a cieľom účastníka a preto je vhodný pre každého záujemcu o pohyb bez ohľadu na vek, úroveň či pohlavie.
                 <br />
-                Tréning môže byť zameraný na stojky, rozvoj flexibility, posilňovanie tela či na parkourové kúsky.
+                Tréning môže byť zameraný na stojky, rozvoj flexibility, posilňovanie tela či na parkourové kúsky. Miesto a termín tréningu si dohodnete individuálne – v Jump Centre v Drietomej alebo v Mestskej športovej hale v Trenčíne (Mládežnícka 1) podľa dostupnosti.
               </p>
             </div>
           </div>
@@ -446,6 +461,7 @@
         <form method="dialog"><button type="submit" aria-label="Zavrieť" autofocus>✕</button></form>
       </div>
       <div class="training-contact-body">
+        <p id="training-contact-location" class="training-contact-location" hidden></p>
         <p>Termín a účasť si dohodnete priamo s trénerom.</p>
         <a class="contact-cta" href="tel:+421949129155">Zavolať: +421 949 129 155</a>
         <a class="contact-cta contact-cta-secondary" id="training-contact-email" href="mailto:michal.pudela@gmail.com">Napísať e-mail</a>
@@ -453,7 +469,7 @@
     </dialog>
     <div class="footer-container">
       <div class="footer">
-        <div class="location-text">TRENČÍN, SLOVENSKO</div>
+        <div class="location-text">TRENČÍN • DRIETOMA</div>
         <div class="social-links">
           <a href="https://www.instagram.com/playinmove/" target="_blank">
             <img
@@ -488,6 +504,6 @@
         });
       }
     </script>
-    <script src="assets/js/training-contact.js" defer></script>
+    <script src="assets/js/training-contact-lokality-r3.js" defer></script>
   </body>
 </html>

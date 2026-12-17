@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sk">
   <head>
 
     <meta charset="UTF-8" />
@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="assets/css/navbar.css" />
     <link rel="stylesheet" href="assets/css/footer.css" />
 
-    <link rel="stylesheet" href="assets/css/contact.css" />
+    <link rel="stylesheet" href="assets/css/contact-prehlad-r4.css" />
   </head>
   <body>
     <div class="container">
@@ -97,109 +97,76 @@
     </div>
     <div id="hamburger-menu-background"></div>
 
-    <section>
-      <div class="contact-header">
-        <div class="contact-header-content">
+    <main>
+      <header class="contact-intro">
+        <div class="contact-intro-content">
           <h1>HĽADÁTE PARKOUROVÝ TRÉNING?<br />SME TU PRE VÁS</h1>
-          <div class="description">
-            Registrujte sa a pripojte sa k našim skupinovým alebo individuálnym tréningom.
-          </div>
-          <div class="motto">PLAYINMOVE - MIESTO KDE POHYB ZAČÍNA!</div>
+          <p>Registrujte sa a pripojte sa k našim skupinovým alebo individuálnym tréningom.</p>
         </div>
-        <!-- <div class="wrapper">
-          <object
-            class="background"
-            type="image/svg+xml"
-            data="assets/svg/svg-contact-page-background.svg"
-          ></object>
-        </div> -->
-      </div>
-      <div class="contact-info">
-        <div class="contact-card">
-          <div class="contact-card-header">
-            <div class="contact-card-header-icon">
-              <object
-                style="width: 100%"
-                type="image/svg+xml"
-                data="assets/svg/svg-contact-title-icon.svg"
-                width="216"
-              ></object>
-            </div>
-            <div class="contact-card-header-title">KONTAKT</div>
+      </header>
+
+      <section class="contact-overview" aria-label="Kontakt a tréningové lokality">
+        <div class="contact-details">
+          <div class="contact-details-heading">
+            <img class="contact-title-icon" src="assets/svg/svg-contact-title-icon.svg" alt="" />
+            <h2>KONTAKT</h2>
           </div>
-          <div class="contact-card-content">
-            <div class="contact-card-content-item">
-              <div class="contact-card-content-item-icon">
-                <object
-                  class="mail-icon-size"
-                  type="image/svg+xml"
-                  data="assets/svg/mail-icon.svg"
-                ></object>
-              </div>
-              <div class="contact-card-content-item-value">michal.pudela@gmail.com</div>
-            </div>
-            <div class="contact-card-content-item">
-              <div class="contact-card-content-item-icon">
-                <object
-                  class="phone-icon-size"
-                  type="image/svg+xml"
-                  data="assets/svg/phone-icon.svg"
-                  width="216"
-                ></object>
-              </div>
-              <div class="contact-card-content-item-value">+ 421 949 129 155</div>
-            </div>
-            <div class="contact-card-content-item">
-              <div class="contact-card-content-item-icon">
-                <object
-                  class="location-icon-size"
-                  type="image/svg+xml"
-                  data="assets/svg/location-icon.svg"
-                  width="216"
-                ></object>
-              </div>
-              <div class="contact-card-content-item-value">Trenčín, Slovensko</div>
-            </div>
-            <div class="contact-card-content-item" style="align-items: flex-start">
-              <div class="contact-card-content-item-icon">
-                <object
-                  class="location-icon-size"
-                  type="image/svg+xml"
-                  data="assets/svg/location-icon.svg"
-                  width="216"
-                ></object>
-              </div>
-              <div class="contact-card-content-item-value">
-                Jump Centrum, Drietoma 703, 913 03, Drietoma, Slovensko (Skupinové tréningy)
-              </div>
-            </div>
+          <div class="contact-methods">
+            <a class="contact-method" href="tel:+421949129155">
+              <span class="contact-method-icon"><img src="assets/svg/phone-icon.svg" alt="" /></span>
+              <span><span class="contact-label">Telefón</span><strong>+421 949 129 155</strong></span>
+            </a>
+            <a class="contact-method" href="mailto:michal.pudela@gmail.com">
+              <span class="contact-method-icon"><img src="assets/svg/mail-icon.svg" alt="" /></span>
+              <span><span class="contact-label">E-mail</span><strong>michal.pudela@gmail.com</strong></span>
+            </a>
           </div>
-          <div class="contact-card-footer">
-            <a href="https://www.instagram.com/playinmove/" target="_blank">
-              <img
-                      src="assets/svg/icon-instagram.svg"
-                      class="social-icon"
-              />
+          <div class="contact-socials">
+            <a href="https://www.instagram.com/playinmove/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <img src="assets/svg/icon-instagram.svg" alt="" />
             </a>
-            <a href="https://www.facebook.com/profile.php?id=100069611048714" target="_blank"
-            ><img
-                    src="assets/svg/icon-facebook.svg"
-                    class="social-icon"
-            />
+            <a href="https://www.facebook.com/profile.php?id=100069611048714" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <img src="assets/svg/icon-facebook.svg" alt="" />
             </a>
-            <a href="https://www.youtube.com/channel/UC6IL4oCWK1LVL6VYLiklppQ" target="_blank"
-            ><img
-                    src="assets/svg/icon-youtube.svg"
-                    class="social-icon"
-            />
+            <a href="https://www.youtube.com/channel/UC6IL4oCWK1LVL6VYLiklppQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <img src="assets/svg/icon-youtube.svg" alt="" />
             </a>
           </div>
         </div>
-      </div>
-    </section>
+
+        <div class="contact-locations">
+          <h2>KDE TRÉNUJEME?</h2>
+          <article class="contact-venue" id="lokalita-trencin">
+            <img class="contact-location-pin" src="assets/svg/location-icon.svg" alt="" />
+            <div class="venue-copy">
+              <h3>Trenčín</h3>
+              <p class="contact-venue-name">Mestská športová hala</p>
+              <p class="contact-address">Mládežnícka 1, Trenčín</p>
+              <div class="contact-venue-types">
+                <a href="index.html#section-group-training">Skupinový tréning</a>
+                <a href="index.html#section-individual-training">Individuálny tréning podľa dohody</a>
+              </div>
+              <a class="contact-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Mestsk%C3%A1+%C5%A1portov%C3%A1+hala+Ml%C3%A1de%C5%BEn%C3%ADcka+1+Tren%C4%8D%C3%ADn" target="_blank" rel="noopener noreferrer">Zobraziť na mape</a>
+            </div>
+          </article>
+          <article class="contact-venue" id="lokalita-drietoma">
+            <img class="contact-location-pin" src="assets/svg/location-icon.svg" alt="" />
+            <div class="venue-copy">
+              <h3>Drietoma</h3>
+              <p class="contact-venue-name">Jump Centrum</p>
+              <p class="contact-address">Drietoma 703, 913 03 Drietoma</p>
+              <div class="contact-venue-types">
+                <a href="index.html#section-individual-training">Individuálny tréning</a>
+              </div>
+              <a class="contact-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Jump+Centrum+Drietoma+703" target="_blank" rel="noopener noreferrer">Zobraziť na mape</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
     <div class="footer-container">
       <div class="footer">
-        <div class="location-text">TRENČÍN, SLOVENSKO</div>
+        <div class="location-text">TRENČÍN • DRIETOMA</div>
         <div class="social-links">
           <a href="https://www.instagram.com/playinmove/" target="_blank">
             <img
