@@ -49,7 +49,18 @@ body.about-page {
   line-height: 1.5;
   margin: 0;
 }
-@media (max-width: 820px) { .about-page main { padding-top: 91px; } }
+@media (max-width: 820px) {
+  .about-page main { padding-top: 91px; }
+  .about-intro {
+    /* Keep the decorative wave independent of the height of the text. */
+    --wave-depth: clamp(58px, 6vw, 84px);
+    background-image: linear-gradient(#fcb223, #fcb223), url("../svg/svg-contact-page-background.svg");
+    background-position: center top, center bottom;
+    background-size: 100% calc(100% - var(--wave-depth)), 100% calc(var(--wave-depth) * 5);
+    background-repeat: no-repeat;
+    padding-bottom: calc(var(--wave-depth) + clamp(24px, 3vw, 36px));
+  }
+}
 @media (max-width: 700px) { .about-page main { padding-top: 81px; } .about-principles { grid-template-columns: 1fr; gap: 16px; } }
 @media (max-width: 550px) { .about-page main { padding-top: 76px; } }
 @media (max-width: 460px) { .about-page main { padding-top: 71px; } }
