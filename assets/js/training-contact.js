@@ -15,7 +15,7 @@ if (contactDialog && typeof contactDialog.showModal === 'function') {
       event.preventDefault();
       const subject = subjects[trigger.dataset.interest] || subjects.training;
       title.textContent = subject;
-      mail.href = 'mailto:michal.pudela@gmail.com?subject=' + encodeURIComponent('PLAYINMOVE – ' + subject);
+      mail.href = 'mailto:playinmove@gmail.com?subject=' + encodeURIComponent('PLAYINMOVE – ' + subject);
       previousTrigger = trigger;
       if (!contactDialog.open) contactDialog.showModal();
     });

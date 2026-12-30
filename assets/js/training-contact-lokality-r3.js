@@ -21,7 +21,7 @@ if (contactDialog && typeof contactDialog.showModal === 'function') {
         location.textContent = locations[trigger.dataset.interest] || '';
         location.hidden = !location.textContent;
       }
-      mail.href = 'mailto:michal.pudela@gmail.com?subject=' + encodeURIComponent('PLAYINMOVE – ' + subject + (trigger.dataset.interest === 'group' ? ' – Trenčín' : trigger.dataset.interest === 'individual' ? ' – miesto podľa dohody' : ''));
+      mail.href = 'mailto:playinmove@gmail.com?subject=' + encodeURIComponent('PLAYINMOVE – ' + subject + (trigger.dataset.interest === 'group' ? ' – Trenčín' : trigger.dataset.interest === 'individual' ? ' – miesto podľa dohody' : ''));
       previousTrigger = trigger;
       if (!contactDialog.open) contactDialog.showModal();
     });
